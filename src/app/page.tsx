@@ -32,16 +32,6 @@ export default function LandingPage() {
       navItems={[
         {
           name: "Home",          id: "/"},
-        {
-          name: "Documents",          id: "/documents"},
-        {
-          name: "Real Estate",          id: "/real-estate"},
-        {
-          name: "Cars",          id: "/cars"},
-        {
-          name: "Concierge",          id: "/concierge"},
-        {
-          name: "Contact",          id: "/contact"},
       ]}
       brandName="Bonanno Executive"
     />
@@ -136,9 +126,9 @@ export default function LandingPage() {
         {
           id: "4",          title: "EN: Beyond Expectations | IT: Oltre le Aspettative | RU: Превосходя ожидания | UA: Перевершуючи очікування",          quote: "EN: Our family's needs are diverse, from securing rare classic cars to private event planning. Bonanno Executive consistently goes above and beyond, offering solutions we didn't even know were possible. An indispensable partner. | IT: Le esigenze della nostra famiglia sono diverse, dall'ottenimento di rare auto d'epoca alla pianificazione di eventi privati. Bonanno Executive supera costantemente le aspettative, offrendo soluzioni che non sapevamo nemmeno fossero possibili. Un partner indispensabile. | RU: Потребности нашей семьи разнообразны, от приобретения редких классических автомобилей до организации частных мероприятий. Bonanno Executive постоянно превосходит ожидания, предлагая решения, о которых мы даже не подозревали. Незаменимый партнер. | UA: Потреби нашої родини різноманітні, від придбання рідкісних класичних автомобілів до планування приватних заходів. Bonanno Executive постійно перевершує очікування, пропонуючи рішення, про які ми навіть не підозрювали. Незамінний партнер.",          name: "Sergei Orlov",          role: "Family Office Director",          imageSrc: "http://img.b2bpic.net/free-photo/handsome-muscular-caucasian-male-dresses-white-shirt-near-window-morning_613910-6365.jpg",          imageAlt: "Sergei Orlov, Family Office Director"},
         {
-          id: "5",          title: "EN: Masterful Logistics | IT: Logistica Magistrale | RU: Мастерская логистика | UA: Майстерна логістика",          quote: "EN: Managing international transport and documentation for our business operations in Italy used to be a challenge. Bonanno Executive turned it into a seamless process. Their logistical expertise is truly masterful. | IT: Gestire il trasporto internazionale e la documentazione per le nostre operazioni commerciali in Italia era una sfida. Bonanno Executive l'ha trasformato in un processo senza interruzioni. La loro esperienza logistica è davvero magistrale. | RU: Управление международными перевозками и документацией для наших деловых операций в Италии раньше было проблемой. Bonanno Executive превратил это в бесперебойный процесс. Их логистический опыт поистине виртуозен. | UA: Управління міжнародними перевезеннями та документацією для наших ділових операцій в Італії раніше було викликом. Bonanno Executive перетворив це на безперебійний процес. Їхній логістичний досвід справді майстерний.",          name: "Maria Popova",          role: "Operations Manager, Global Corp",          imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-using-tablet-celebrating-success-outdoor-cafe_1262-18867.jpg",          imageAlt: "Maria Popova, Operations Manager, Global Corp"},
+          id: "5",          title: "EN: Masterful Logistics | IT: Logistica Magistrale | RU: Мастерская логистика | UA: Майстерна логістика",          quote: "EN: Managing international transport and documentation for our business operations in Italy used to be a challenge. Bonanno Executive turned it into a seamless process. Their logistical expertise is truly masterful. | IT: Gestire il trasporto internazionale e la documentazione per le nostre operazioni commerciali in Italia era una sfida. Bonanno Executive l'ha trasformato in un processo senza interruzioni. La loro esperienza logistica è davvero magistrale. | RU: Управление международными перевозками и документацией для наших деловых операций в Италии раньше было проблемой. Bonanno Executive превратил это в бесперебойный процесс. Их логистический опыт поистине виртуозен. | UA: Управління міжнародними перевезеннями та документацією для наших ділових операцій в Італії раніше було викликом. Їхній логістичний досвід справді майстерний.",          name: "Maria Popova",          role: "Operations Manager, Global Corp",          imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-using-tablet-celebrating-success-outdoor-cafe_1262-18867.jpg",          imageAlt: "Maria Popova, Operations Manager, Global Corp"},
       ]}
-      title="EN: Voices of Our Esteemed Clients | IT: Le Voci dei Nostri Stimati Clienti | RU: Отзывы наших уважаемых клиентов | UA: Відгуки наших шановних клієнтів"
+      title="EN: Voices of Our Esteemed Clients | IT: Le Voci dei Nostri Stimati Clienti | RU: Отзывы наших уважаемых клиентов | UA: Отзывы наших уважаемых клиентов"
       description="EN: Discover why high-net-worth individuals and businesses trust Bonanno Executive for their most critical needs in Italy. | IT: Scoprite perché individui e aziende con alto patrimonio si affidano a Bonanno Executive per le loro esigenze più critiche in Italia. | RU: Узнайте, почему состоятельные частные лица и компании доверяют Bonanno Executive решение своих самых важных задач в Италии. | UA: Дізнайтеся, чому заможні приватні особи та компанії довіряють Bonanno Executive вирішення своїх найважливіших потреб в Італії."
     />
   </div>
@@ -161,20 +151,6 @@ export default function LandingPage() {
           items: [
             {
               label: "EN: Home | IT: Home | RU: Главная | UA: Головна",              href: "/"},
-            {
-              label: "EN: Documents | IT: Documenti | RU: Документы | UA: Документи",              href: "/documents"},
-            {
-              label: "EN: Real Estate | IT: Immobiliare | RU: Недвижимость | UA: Нерухомість",              href: "/real-estate"},
-          ],
-        },
-        {
-          items: [
-            {
-              label: "EN: Cars | IT: Auto | RU: Автомобили | UA: Автомобілі",              href: "/cars"},
-            {
-              label: "EN: Concierge | IT: Concierge | RU: Консьерж | UA: Консьєрж",              href: "/concierge"},
-            {
-              label: "EN: Contact | IT: Contatti | RU: Контакты | UA: Контакти",              href: "/contact"},
           ],
         },
         {
