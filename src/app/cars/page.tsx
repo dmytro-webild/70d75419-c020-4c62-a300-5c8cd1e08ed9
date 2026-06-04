@@ -44,7 +44,6 @@ export default function CarsPage() {
 
   <div id="cars-services" data-section="cars-services">
     <FeatureCardTwentySix
-      animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
       title="EN: Our Exclusive Car Services | IT: I Nostri Esclusivi Servizi Auto | RU: Наши эксклюзивные автомобильные услуги | UA: Наші ексклюзивні автомобільні послуги"
