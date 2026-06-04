@@ -44,7 +44,6 @@ export default function ConciergePage() {
 
   <div id="concierge-services" data-section="concierge-services">
     <FeatureCardTwentySix
-      animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
       title="EN: Bespoke Concierge Solutions | IT: Soluzioni Concierge Su Misura | RU: Индивидуальные консьерж-решения | UA: Індивідуальні консьєрж-рішення"
