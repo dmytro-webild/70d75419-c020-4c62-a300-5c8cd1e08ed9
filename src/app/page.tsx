@@ -57,13 +57,13 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/senior-businessman-with-arms-crossed-outside-modern-office-building_1139-1077.jpg",          imageAlt: "Smiling man in a suit"},
         {
           name: "Maria S.",          handle: "@MSmith",          testimonial: "Bonanno Executive's team ensured my complex real estate transaction was seamless and stress-free. Their attention to detail and proactive communication were outstanding. Highly recommend their services for anyone in Italy. | IT: Il team di Bonanno Executive ha reso la mia complessa transazione immobiliare fluida e senza stress. La loro attenzione ai dettagli e la comunicazione proattiva sono state eccezionali. Consiglio vivamente i loro servizi a chiunque in Italia.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg",          imageAlt: "elegant businesswoman portrait smile"},
+          imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg?_wi=1",          imageAlt: "elegant businesswoman portrait smile"},
       ]}
       buttons={[
         {
           text: "EN: Request Consultation | IT: Richiedi Consulenza | RU: Запросить консультацию | UA: Замовити консультацію",          href: "/contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg?_wi=2"
       imageAlt="Luxury Italian villa with a personal assistant managing details"
       showBlur={true}
     />
