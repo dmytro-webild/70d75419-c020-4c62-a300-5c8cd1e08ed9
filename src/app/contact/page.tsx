@@ -69,6 +69,7 @@ export default function ContactPage() {
                         title="Connect with Bonanno Executive"
                         description="We are here to assist you with all your elite personal assistance needs in Italy. Reach out to us through the form below or via any of our direct contact options."
                         background={{ variant: 'radial-gradient' }}
+                        useInvertedBackground={false}
                         imageSrc="http://img.b2bpic.net/free-photo/young-man-wearing-headphones-writing-something-his-notebook_1098-19349.jpg?_wi=1"
                         imageAlt="Elegant office setting with phone and laptop"
                         mediaAnimation="slide-up"
