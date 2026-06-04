@@ -73,7 +73,7 @@ export default function LandingPage() {
           imageAlt: "Smiling man in a suit",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg?_wi=1",
           imageAlt: "elegant businesswoman portrait smile",
         },
       ]}
@@ -83,7 +83,7 @@ export default function LandingPage() {
           href: "/contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg?_wi=2"
       imageAlt="Luxury Italian villa with a personal assistant managing details"
       showBlur={true}
     />
@@ -121,7 +121,7 @@ export default function LandingPage() {
           description: "EN: Expert guidance through buying, selling, and managing luxury properties in Italy. | IT: Guida esperta attraverso l'acquisto, la vendita e la gestione di proprietà di lusso in Italia. | RU: Экспертное сопровождение при покупке, продаже и управлении элитной недвижимостью в Италии. | UA: Експертне супровід при купівлі, продажу та управлінні елітною нерухомістю в Італії.",
           bentoComponent: "reveal-icon",
           icon: Home,
-          imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661580.jpg?_wi=3",
           imageAlt: "professional office interior luxury",
         },
         {
