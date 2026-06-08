@@ -31,7 +31,14 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Home",          id: "/"},
+          name: "English",          id: "/"
+        },
+        {
+          name: "Русский",          id: "/ru"
+        },
+        {
+          name: "Italiano",          id: "/it"
+        }
       ]}
       brandName="Bonanno Executive"
     />
