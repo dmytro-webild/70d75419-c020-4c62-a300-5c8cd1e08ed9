@@ -10,15 +10,15 @@
   --accent: #ffffff;
   --background-accent: #ffffff; */
 
-  --background: #0A1128;
-  --card: #152238;
-  --foreground: #FDFDFD;
-  --primary-cta: #D4AF37;
-  --primary-cta-text: #0A1128;
-  --secondary-cta: #324B69;
-  --secondary-cta-text: #FDFDFD;
-  --accent: #F2DC5D;
-  --background-accent: #2D4059;
+  --background: #000000;
+  --card: #481f1f;
+  --foreground: #ffffff;
+  --primary-cta: #ffffff;
+  --primary-cta-text: #280101;
+  --secondary-cta: #361311;
+  --secondary-cta-text: #f6d4d4;
+  --accent: #51000b;
+  --background-accent: #ff2231;
 
   /* text sizing - set by ThemeProvider */
   /* --text-2xs: clamp(0.465rem, 0.62vw, 0.62rem);
