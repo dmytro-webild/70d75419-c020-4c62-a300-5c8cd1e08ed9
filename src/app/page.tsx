@@ -8,7 +8,7 @@ import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestim
 import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
+import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
 import TextAbout from '@/components/sections/about/TextAbout';
 import { Briefcase, Car, FileText, Home } from "lucide-react";
 
@@ -97,7 +97,7 @@ export default function LandingPage() {
         },
       ]}
       title="EN: Our Core Expertise | IT: Le Nostre Competenze Chiave | RU: Наши основные компетенции | UA: Наші основні компетенції"
-      description="EN: Bonanno Executive covers all essential aspects of living and operating in Italy with unparalleled professionalism. | IT: Bonanno Executive copre tutti gli aspetti essenziali del vivere e operare in Italia con professionalità ineguagliabile. | RU: Bonanno Executive охватывает все основные аспекты жизни и ведения деятельности в Италии с беспрецедентным профессионализмом. | UA: Bonanno Executive охоплює всі основні аспекти життя та ведення діяльності в Італії з безпрецедентним професіоналізмом."
+      description="EN: Bonanno Executive covers all essential aspects of living and operating in Italy with unparalleled professionalism. | IT: Bonanno Executive copre tutti gli aspetti essenziali del vivere e operare in Italia con professionalità ineguagliabile. | RU: Bonanno Executive охватывает все основные аспекты жизни и ведения деятельности в Италии с беспрецедентным профессионализмом. | UA: Bonanno Executive охоплює всі основні аспекти життя та ведення діяльності в Італії з безпрецедентным профессионализмом."
     />
   </div>
 
@@ -120,23 +120,30 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardTen
-      textboxLayout="default"
+      <TestimonialCardOne
       useInvertedBackground={false}
+      title="EN: What Our Clients Say | IT: Le Voci dei Nostri Clienti | RU: Отзывы наших клиентов | UA: Відгуки наших клієнтів"
+      description="EN: See how Bonanno Executive provides exceptional results for discerning clients. | IT: Scoprite come Bonanno Executive offre risultati eccezionali a clienti esigenti. | RU: Узнайте, как Bonanno Executive обеспечивает исключительные результаты для взыскательных клиентов. | UA: Дізнайтеся, як Bonanno Executive забезпечує виняткові результати для вибагливих клієнтів."
       testimonials={[
         {
-          id: "1",          title: "EN: Unmatched Efficiency | IT: Efficienza Ineguagliabile | RU: Непревзойденная эффективность | UA: Неперевершена ефективність",          quote: "EN: Bonanno Executive provided an exceptionally smooth process for my property acquisition in Tuscany. Their attention to detail and swift execution truly set them apart. Highly recommended for anyone seeking premium service. | IT: Bonanno Executive ha fornito un processo eccezionalmente fluido per l'acquisizione della mia proprietà in Toscana. La loro attenzione ai dettagli e la rapida esecuzione li distinguono veramente. Altamente raccomandato per chiunque cerchi un servizio premium. | RU: Bonanno Executive обеспечил исключительно гладкий процесс приобретения моей собственности в Тоскане. Их внимание к деталям и быстрое выполнение действительно отличают их. Настоятельно рекомендую всем, кто ищет услуги премиум-класса. | UA: Bonanno Executive забезпечив винятково гладкий процес придбання моєї власності в Тоскані. Їхня увага до деталей та швидке виконання справді відрізняють їх. Настійно рекомендую всім, хто шукає послуги преміум-класу.",          name: "Marco Rossi",          role: "CEO, Rossi Holdings",          imageSrc: "http://img.b2bpic.net/free-photo/positive-confident-businessman-posing-outside_74855-1183.jpg",          imageAlt: "Marco Rossi, CEO, Rossi Holdings"},
+          id: "1",          name: "Marco Rossi",          role: "CEO",          company: "Rossi Holdings",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/positive-confident-businessman-posing-outside_74855-1183.jpg",          imageAlt: "Marco Rossi, CEO, Rossi Holdings"
+        },
         {
-          id: "2",          title: "EN: Absolute Discretion | IT: Massima Discrezione | RU: Абсолютная конфиденциальность | UA: Абсолютна конфіденційність",          quote: "EN: For sensitive legal matters, discretion is paramount. Bonanno Executive handled my case with the utmost privacy and professionalism, delivering results beyond expectation. A trusted partner. | IT: Per questioni legali delicate, la discrezione è fondamentale. Bonanno Executive ha gestito il mio caso con la massima riservatezza e professionalità, fornendo risultati che hanno superato le aspettative. Un partner di fiducia. | RU: Для деликатных юридических вопросов конфиденциальность имеет первостепенное значение. Bonanno Executive справился с моим делом с максимальной конфиденциальностью и профессионализмом, превзойдя все ожидания. Надежный партнер. | UA: Для делікатних юридичних питань конфіденційність має першорядне значення. Bonanno Executive впорався з моєю справою з максимальною конфіденційністю та професіоналізмом, перевершивши всі очікування. Надійний партнер.",          name: "Sofia Lombardi",          role: "Private Investor",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-with-folded-arms-looking-camera_23-2147955314.jpg",          imageAlt: "Sofia Lombardi, Private Investor"},
+          id: "2",          name: "Sofia Lombardi",          role: "Private Investor",          company: "Self-employed",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-with-folded-arms-looking-camera_23-2147955314.jpg",          imageAlt: "Sofia Lombardi, Private Investor"
+        },
         {
-          id: "3",          title: "EN: Seamless Integration | IT: Integrazione Perfetta | RU: Бесшовное внедрение | UA: Безшовна інтеграція",          quote: "EN: Relocating to Rome was effortless thanks to Bonanno Executive. From securing my ideal apartment to managing all residency documents, their support was invaluable. Truly made Italy feel like home. | IT: Il trasferimento a Roma è stato semplice grazie a Bonanno Executive. Dall'ottenimento del mio appartamento ideale alla gestione di tutti i documenti di residenza, il loro supporto è stato inestimabile. Hanno davvero fatto sentire l'Italia come casa. | RU: Переезд в Рим прошел без усилий благодаря Bonanno Executive. От получения моей идеальной квартиры до управления всеми документами на проживание, их поддержка была бесценной. Они действительно помогли почувствовать Италию как дом. | UA: Переїзд до Риму пройшов без зусиль завдяки Bonanno Executive. Від отримання мого ідеального квартири до управління всіма документами на проживання, їхня підтримка була неоціненною. Вони справді допомогли відчути Італію як дім.",          name: "David Chen",          role: "Tech Entrepreneur",          imageSrc: "http://img.b2bpic.net/free-photo/short-haired-pretty-woman-brown-bra-light-blue-shirts-laughs-cozy-atmosphere-outside_197531-18158.jpg",          imageAlt: "David Chen, Tech Entrepreneur"},
+          id: "3",          name: "David Chen",          role: "Tech Entrepreneur",          company: "Innovate Corp",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/short-haired-pretty-woman-brown-bra-light-blue-shirts-laughs-cozy-atmosphere-outside_197531-18158.jpg",          imageAlt: "David Chen, Tech Entrepreneur"
+        },
         {
-          id: "4",          title: "EN: Beyond Expectations | IT: Oltre le Aspettative | RU: Превосходя ожидания | UA: Перевершуючи очікування",          quote: "EN: Our family's needs are diverse, from securing rare classic cars to private event planning. Bonanno Executive consistently goes above and beyond, offering solutions we didn't even know were possible. An indispensable partner. | IT: Le esigenze della nostra famiglia sono diverse, dall'ottenimento di rare auto d'epoca alla pianificazione di eventi privati. Bonanno Executive supera costantemente le aspettative, offrendo soluzioni che non sapevamo nemmeno fossero possibili. Un partner indispensabile. | RU: Потребности нашей семьи разнообразны, от приобретения редких классических автомобилей до организации частных мероприятий. Bonanno Executive постоянно превосходит ожидания, предлагая решения, о которых мы даже не подозревали. Незаменимый партнер. | UA: Потреби нашої родини різноманітні, від придбання рідкісних класичних автомобілів до планування приватних заходів. Bonanno Executive постійно перевершує очікування, пропонуючи рішення, про які ми навіть не підозрювали. Незамінний партнер.",          name: "Sergei Orlov",          role: "Family Office Director",          imageSrc: "http://img.b2bpic.net/free-photo/handsome-muscular-caucasian-male-dresses-white-shirt-near-window-morning_613910-6365.jpg",          imageAlt: "Sergei Orlov, Family Office Director"},
-        {
-          id: "5",          title: "EN: Masterful Logistics | IT: Logistica Magistrale | RU: Мастерская логистика | UA: Майстерна логістика",          quote: "EN: Managing international transport and documentation for our business operations in Italy used to be a challenge. Bonanno Executive turned it into a seamless process. Their logistical expertise is truly masterful. | IT: Gestire il trasporto internazionale e la documentazione per le nostre operazioni commerciali in Italia era una sfida. Bonanno Executive l'ha trasformato in un processo senza interruzioni. La loro esperienza logistica è davvero magistrale. | RU: Управление международными перевозками и документацией для наших деловых операций в Италии раньше было проблемой. Bonanno Executive превратил это в бесперебойный процесс. Их логистический опыт поистине виртуозен. | UA: Управління міжнародними перевезеннями та документацією для наших ділових операцій в Італії раніше було викликом. Їхній логістичний досвід справді майстерний.",          name: "Maria Popova",          role: "Operations Manager, Global Corp",          imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-using-tablet-celebrating-success-outdoor-cafe_1262-18867.jpg",          imageAlt: "Maria Popova, Operations Manager, Global Corp"},
+          id: "4",          name: "Sergei Orlov",          role: "Family Office Director",          company: "Orlov Family Office",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-muscular-caucasian-male-dresses-white-shirt-near-window-morning_613910-6365.jpg",          imageAlt: "Sergei Orlov, Family Office Director"
+        }
       ]}
-      title="EN: Voices of Our Esteemed Clients | IT: Le Voci dei Nostri Stimati Clienti | RU: Отзывы наших уважаемых клиентов | UA: Отзывы наших уважаемых клиентов"
-      description="EN: Discover why high-net-worth individuals and businesses trust Bonanno Executive for their most critical needs in Italy. | IT: Scoprite perché individui e aziende con alto patrimonio si affidano a Bonanno Executive per le loro esigenze più critiche in Italia. | RU: Узнайте, почему состоятельные частные лица и компании доверяют Bonanno Executive решение своих самых важных задач в Италии. | UA: Дізнайтеся, чому заможні приватні особи та компанії довіряють Bonanno Executive вирішення своїх найважливіших потреб в Італії."
+      gridVariant="uniform-all-items-equal"
+      animationType="opacity"
     />
   </div>
 
@@ -145,9 +152,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Luxury Hotel Group",        "Private Wealth Bank",        "International Law Firm",        "Boutique Real Estate",        "Exclusive Automotive Club",        "VIP Concierge Network",        "Corporate Advisory Firm"]}
-      title="EN: Trusted by Discerning Clients and Partners | IT: Scelto da Clienti e Partner Esigenti | RU: Нам доверяют взыскательные клиенты и партнеры | UA: Нам довіряють вимогливі клієнти та партнеры"
-      description="EN: Our network of trusted associations underscores our commitment to excellence and unparalleled service delivery. | IT: La nostra rete di associazioni di fiducia sottolinea il nostro impegno per l'eccellenza e la fornitura di servizi senza pari. | RU: Наша сеть доверенных партнеров подчеркивает нашу приверженность совершенству и предоставлению беспрецедентных услуг. | UA: Наша мережа довірених партнерів підкреслює нашу прихильність досконалості та наданню безпрецедентних послуг."
+        "Luxury Hotel Group",        "Private Wealth Bank",        "International Law Firm"
+      ]}
+      title="EN: Trusted Partnerships | IT: Partner Fidati | RU: Надежные партнеры | UA: Надійні партнери"
+      description="EN: Collaborating with leading names to deliver excellence. | IT: Collaboriamo con nomi di spicco per offrire eccellenza. | RU: Сотрудничаем с ведущими компаниями для достижения совершенства. | UA: Співпрацюємо з провідними компаніями для досягнення досконалості."
+      showCard={false}
     />
   </div>
 
@@ -157,19 +166,20 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "EN: Home | IT: Home | RU: Главная | UA: Головна",              href: "/"},
-          ],
+              label: "EN: Home | IT: Home | RU: Главная | UA: Головна",              href: "/"
+            }
+          ]
         },
         {
           items: [
             {
-              label: "LinkedIn",              href: "https://linkedin.com"},
+              label: "LinkedIn",              href: "https://linkedin.com"
+            },
             {
-              label: "Instagram",              href: "https://instagram.com"},
-            {
-              label: "Telegram",              href: "https://t.me/bonannoexecutive"},
-          ],
-        },
+              label: "Telegram",              href: "https://t.me/bonannoexecutive"
+            }
+          ]
+        }
       ]}
       logoText="Bonanno Executive"
     />
